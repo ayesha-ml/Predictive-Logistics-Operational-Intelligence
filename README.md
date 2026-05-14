@@ -2,7 +2,7 @@
 
 A comprehensive data pipeline designed to transform raw logistical records into high-impact business decisions. This project demonstrates the integration of relational database engineering, advanced statistical modeling, and executive-level business intelligence.
 
-![Logistics Control Tower](dashboard/D1.png)
+![Logistics Control Tower](Dashboard/D1.png)
 
 ## Project Objective
 The goal of this system is to bridge the gap between historical logistical data and future operational readiness. By analyzing order patterns and shipping variances, the system provides two distinct layers of insight:
